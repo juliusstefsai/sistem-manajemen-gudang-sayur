@@ -1,0 +1,34 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.log
+
+# Environment and private keys
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Runtime, backups, database dumps and uploads
+uploads/
+backups/
+*.sql.gz
+*.dump
+*.bak
+# Do not ignore all .sql: versioned migration SQL is required.
+*.local.sql
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test outputs
+playwright-report/
+test-results/
